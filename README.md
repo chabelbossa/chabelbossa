@@ -10,6 +10,14 @@
   <img src="https://komarev.com/ghpvc/?username=chabelbossa&style=for-the-badge&color=F28100&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
+## [Applied AI Lab](https://chabelbossa.github.io/applied-ai-lab/)
+
+I built six interactive studies you can try in your browser. A good place to start is [LinguaFair](https://chabelbossa.github.io/applied-ai-lab/#linguafair). Give five languages the same minimum service rate and see when a single server can no longer meet it.
+
+- Compare Whisper runtimes in [VoiceBench Local](https://chabelbossa.github.io/applied-ai-lab/#voicebench) or set a memory budget in [WebGPU Inference Lab](https://chabelbossa.github.io/applied-ai-lab/#webgpu).
+- Find a transcript error that [SpeechGuard](https://chabelbossa.github.io/applied-ai-lab/#speechguard) misses and see how microphone placement affects [Spatial ASR](https://chabelbossa.github.io/applied-ai-lab/#spatial-asr).
+- Compare the time from audio upload to answer at two output limits in [Offline Kinyarwanda Voice AI](https://chabelbossa.github.io/applied-ai-lab/#offline-voice).
+
 ---
 
 ## The Short Version
